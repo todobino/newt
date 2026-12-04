@@ -1,0 +1,41 @@
+# Kimble Work Theory (KWT)
+
+**Purpose to practice.**
+
+An evolving framework of concepts, principles, methods and practices for understanding, organizing and accomplishing work.
+
+By Brian Kimble.
+
+KWT connects the purpose of an organization to the work people and systems actually perform. It separates desired outcomes from plans, plans from execution and execution from verified results. It is intended for human teams, agent-assisted work and combinations of the two.
+
+KWT is not a claim to have invented project management. It synthesizes established practices and explores how they can fit together, including strategic planning, project and program management, predictive and adaptive delivery, goal-oriented management and the emerging role of agents.
+
+## Start here
+
+| Section | What it contains |
+| --- | --- |
+| [Concepts](CONCEPTS.md) | Vocabulary and the work ontology |
+| [Principles](principles/README.md) | Foundational propositions |
+| [Frameworks](frameworks/README.md) | Structures for organizing work |
+| [Methods](methods/README.md) | Approaches to managing and delivering work |
+| [Practices](practices/README.md) | Concrete behaviors and checks |
+| [Essays](essays/README.md) | Explorations and evolving theory |
+| [Templates](templates/README.md) | Reusable planning and review artifacts |
+| [Examples](examples/README.md) | Illustrations of the concepts in use |
+
+## Central ideas
+
+1. Purpose gives direction; goals define what should become true.
+2. Organizational work and its execution are different, connected systems.
+3. A plan is a hypothesis about how to accomplish an outcome.
+4. Completion is established by evidence and acceptance, not by activity alone.
+5. Organize work at the simplest useful level, and choose delivery methods appropriate to uncertainty, risk and dependencies.
+6. Maintain durable records and clear accountability independent of individual tools and workers.
+
+## Related work
+
+[CORA](https://github.com/todobino/cora), Conventions for Organizing and Running Agents, applies compatible principles to agentic systems. KWT is broader and does not require AI or any particular software.
+
+This is a living body of work. Proposed methods and essays are exploratory rather than universally binding. Contributions and critique are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Licensed under [CC BY 4.0](LICENSE).
