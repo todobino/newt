@@ -1,0 +1,7 @@
+# Frameworks
+
+Frameworks describe relationships among concepts and provide reusable structures. They do not require every layer or role in every organization.
+
+- [Work ontology](work-ontology.md): strategic direction, organizational work and execution.
+- [Goal-oriented management](goal-oriented-management.md): outcome-first delegation and acceptance.
+- [Organization and governance](organization-and-governance.md): authority, accountability, domains and expertise.

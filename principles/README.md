@@ -1,0 +1,24 @@
+# Principles
+
+The foundational propositions of KWT. They describe useful defaults for organizing work rather than universal laws.
+
+## Purpose and outcomes
+
+1. Purpose gives direction. A mission and vision guide strategic choices; goals specify what should become true.
+2. Define success before committing to a plan. An outcome requires observable acceptance conditions.
+3. A plan is a hypothesis about how to reach the outcome. Revise it when evidence invalidates assumptions; do not silently revise the outcome to fit the plan.
+4. Activity is not achievement. Finishing tasks is evidence of progress, not proof that the goal is satisfied.
+
+## Organization and accountability
+
+5. Use the simplest organizational structure that serves the work. Do not create hierarchy or administrative overhead merely because a framework permits it.
+6. Every accountable commitment needs a responsible owner. Authority, responsibility and access should be explicitly scoped.
+7. Consult relevant domain experts and affected stakeholders. Expertise informs a decision; the accountable decision-maker retains responsibility.
+8. Delegate outcomes within clear constraints. Workers should have room to determine implementation without gaining unauthorized decision rights.
+
+## Delivery and learning
+
+9. Separate predictable dependencies from uncertain discovery. Use predictive planning where relationships are stable and adaptive iterations where learning changes the plan.
+10. Make material constraints, blockers, assumptions and tradeoffs visible.
+11. Preserve work records, decisions and knowledge independently of any individual worker or tool. Logs and conversation history supplement, rather than replace, canonical records.
+12. Verify outcomes against agreed conditions and learn from failures. Improvement should reduce friction and improve quality, not increase activity for its own sake.
