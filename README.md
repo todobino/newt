@@ -33,6 +33,7 @@ KWT is not a claim to have invented project management. It synthesizes establish
 6. Maintain durable records and clear accountability independent of individual tools and workers.
 7. Local optimization does not equal systemic optimization. Improve the constraint when seeking greater system throughput.
 8. Make all four categories of work visible: planned operations, unplanned operations, internal projects and external projects.
+9. Establish necessity before optimization. Question requirements, eliminate unnecessary work, simplify, accelerate and automate in that order.
 
 ## Related work
 
