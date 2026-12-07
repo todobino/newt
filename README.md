@@ -36,6 +36,7 @@ KWT is not a claim to have invented project management. It synthesizes establish
 8. Make all four categories of work visible: planned operations, unplanned operations, internal projects and external projects.
 9. Establish necessity before optimization. Question requirements, eliminate unnecessary work, simplify, accelerate and automate in that order.
 10. Scope, time and cost are interdependent. Make delivery tradeoffs explicit and preserve the intended outcome.
+11. Seek independent judgment before decisions, establish accountable decision authority and commit to coordinated execution. Preserve dissent for learning and escalate material new evidence or risks.
 
 ## Related work
 
