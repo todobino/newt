@@ -31,6 +31,8 @@ KWT is not a claim to have invented project management. It synthesizes establish
 4. Completion is established by evidence and acceptance, not by activity alone.
 5. Organize work at the simplest useful level, and choose delivery methods appropriate to uncertainty, risk and dependencies.
 6. Maintain durable records and clear accountability independent of individual tools and workers.
+7. Local optimization does not equal systemic optimization. Improve the constraint when seeking greater system throughput.
+8. Make all four categories of work visible: planned operations, unplanned operations, internal projects and external projects.
 
 ## Related work
 

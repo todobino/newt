@@ -42,6 +42,23 @@ KWT uses a common vocabulary to distinguish purpose, organization, work planning
 | Dependency | A relationship in which work or acceptance relies on another input, action or decision. |
 | Blocker | An unresolved condition that prevents authorized progress. |
 
+## Work classification and system performance
+
+| Concept | Meaning |
+| --- | --- |
+| Planned operational work | Expected work that sustains an existing function or service. |
+| Unplanned operational work | Unexpected work that must be evaluated and, when warranted, undertaken to sustain or restore a function or fulfill an emergent operational need. |
+| Internal project work | Work contributing to a temporary undertaking that primarily improves the performing domain's own capabilities, processes or systems. |
+| External project work | Work contributing to a project, program or initiative sponsored beyond the performing domain's scope to serve broader or cross-domain objectives. |
+| Work system | A defined set of interdependent people, resources, processes and decisions that produces an intended result. |
+| Constraint | A factor that currently limits a work system's ability to achieve more of its defined objective. |
+| Bottleneck | A resource or stage whose effective capacity limits the flow of work through a system. A constraint may also be a policy, demand limitation or other non-capacity factor. |
+| Throughput | The rate at which a defined work system delivers completed, accepted units of output. The unit and system boundary must be specified. |
+| Local optimization | An improvement to the performance of a component or stage considered independently of the whole system. |
+| Systemic optimization | An improvement to the performance of the defined system against its objective, established through evidence at the system level. |
+
+The four work categories describe demand on a particular domain's capacity, not additional layers in the work hierarchy. See [Four categories of work](frameworks/four-categories-of-work.md) and [Constraint-focused improvement](methods/constraint-focused-improvement.md).
+
 ## Execution and records
 
 | Concept | Meaning |
