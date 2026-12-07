@@ -19,6 +19,10 @@ This is an illustrative hierarchy of increasingly concrete work, not a compulsor
 
 A mission expresses an enduring purpose. A vision expresses the desired future state. Initiatives direct investment or effort toward that vision. Projects organize temporary undertakings under constraints of scope, time and resources. Operations sustain an organization over time and may incorporate recurring projects or programs.
 
+## Work categories
+
+The hierarchy describes how work is organized; work categories describe why it consumes a domain's capacity. Planned operations, unplanned operations, internal projects and external projects can all contain tasks and execution jobs. A project may belong to a larger program or initiative without changing the category of the performing domain's contribution. See [Four categories of work](four-categories-of-work.md).
+
 ## Outcome objects
 
 Goals are not a mandatory hierarchy level. They describe what should become true, independently of the undertaking chosen to achieve it. A goal can belong directly to a domain or be linked to an initiative, program, project, workstream or task. One goal may require several projects; a project may pursue several goals.

@@ -22,3 +22,8 @@ The foundational propositions of KWT. They describe useful defaults for organizi
 10. Make material constraints, blockers, assumptions and tradeoffs visible.
 11. Preserve work records, decisions and knowledge independently of any individual worker or tool. Logs and conversation history supplement, rather than replace, canonical records.
 12. Verify outcomes against agreed conditions and learn from failures. Improvement should reduce friction and improve quality, not increase activity for its own sake.
+
+## System performance and work allocation
+
+13. Local optimization does not equal systemic optimization. An improvement that does not relieve the limiting constraint, directly or indirectly, does not increase system throughput. Evaluate other benefits such as quality, cost and risk separately. See [Constraint-focused improvement](../methods/constraint-focused-improvement.md).
+14. Make all four categories of work visible and allocate capacity deliberately. Protect ongoing operations, respond proportionately to unexpected demands, invest in internal improvements and account for external commitments. See [Four categories of work](../frameworks/four-categories-of-work.md).
