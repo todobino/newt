@@ -1,6 +1,6 @@
 # Building a house
 
-The mission may be to provide suitable housing; the vision, accessible and reliable homes. An initiative to develop a housing site might include a program coordinating related projects. A single house construction is a project with scope, timeline and resource constraints.
+The mission may be to provide suitable housing; the vision, accessible and reliable homes. An initiative to develop a housing site might include a program coordinating related projects. A single house construction is a project with scope, time and cost constraints.
 
 Foundation construction is a workstream. Its goal is a foundation ready for subsequent construction, and its milestone is accepted foundation completion. Tasks include selecting a contractor, finalizing the design, procuring materials and constructing the foundation.
 

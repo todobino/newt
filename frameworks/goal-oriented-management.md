@@ -20,7 +20,7 @@ The same person may hold multiple roles in a small team. Delegation does not tra
 5. Verify: compare actual results with acceptance criteria.
 6. Accept, continue or stop: complete the goal only when conditions and required approvals are met; otherwise report the gap, propose next steps or record cancellation.
 
-When planning or adapting a project, establish the flexibility of its scope, budget and timeline and escalate material tradeoffs to the accountable decision-maker. See [Triple constraint](triple-constraint.md). Changes to delivery parameters do not automatically change the goal or its acceptance criteria.
+When planning or adapting a project, establish the flexibility of its scope, time and cost and escalate material tradeoffs to the accountable decision-maker. See [Triple constraint](triple-constraint.md). Changes to delivery parameters do not automatically change the goal or its acceptance criteria.
 
 The goal is a persistent object. It can be linked to conversations, projects, tasks, deliverables and execution records without being defined by them.
 

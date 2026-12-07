@@ -17,7 +17,7 @@ Mission
 
 This is an illustrative hierarchy of increasingly concrete work, not a compulsory tree. An initiative can sponsor a project directly; a small project may need only tasks. Programs coordinate related projects and activities for shared benefits. Workstreams can proceed in parallel; dependencies determine execution order.
 
-A mission expresses an enduring purpose. A vision expresses the desired future state. Initiatives direct investment or effort toward that vision. Projects organize temporary undertakings under constraints of scope, budget and timeline. These attributes can also be applied proportionately to tasks and other bounded work. See [Triple constraint](triple-constraint.md). Operations sustain an organization over time and may incorporate recurring projects or programs.
+A mission expresses an enduring purpose. A vision expresses the desired future state. Initiatives direct investment or effort toward that vision. Projects organize temporary undertakings under constraints of scope, time and cost. These attributes can also be applied proportionately to tasks and other bounded work. See [Triple constraint](triple-constraint.md). Operations sustain an organization over time and may incorporate recurring projects or programs.
 
 ## Work categories
 
