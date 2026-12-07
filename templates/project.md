@@ -4,9 +4,19 @@
 - Accountable project owner:
 - Stakeholders and domain experts:
 - In scope / out of scope:
-- Resource budget:
-- Timeline and constraints:
+- Budget (money and any separately allocated resources):
+- Timeline and milestones:
 - Dependencies and risks:
+
+## Delivery constraints
+
+| Attribute | Baseline / limit | Flexibility (fixed, preferred, flexible) | Approval authority for material changes |
+| --- | --- | --- | --- |
+| Scope | | | |
+| Budget | | | |
+| Timeline | | | |
+
+Record acceptance criteria and non-negotiable obligations separately. If the baseline becomes infeasible, identify options and their impacts before seeking approval to revise it. See [Triple constraint](../frameworks/triple-constraint.md). Use the table only where the project's complexity warrants it.
 
 ## Workstreams and milestones
 

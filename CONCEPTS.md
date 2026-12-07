@@ -29,7 +29,11 @@ KWT uses a common vocabulary to distinguish purpose, organization, work planning
 | Concept | Meaning |
 | --- | --- |
 | Program | Coordination of related projects and activities to achieve benefits that are better pursued together. A program may be finite or ongoing. |
-| Project | A temporary undertaking organized to deliver an outcome within constraints of scope, time and resources. |
+| Project | A temporary undertaking organized to deliver an outcome within constraints of scope, budget and timeline. |
+| Scope | The agreed outputs and work included in an undertaking, including its boundaries and exclusions. |
+| Budget | The approved allocation of money and, where relevant, separately specified labor, compute or other resources available to an undertaking. |
+| Timeline | The planned temporal boundaries, sequencing, milestones and completion expectations of an undertaking; often called its schedule. |
+| Triple constraint | The interdependence of scope, budget and timeline in delivering an undertaking. Changes to one warrant reassessment of the others. See [Triple constraint](frameworks/triple-constraint.md). |
 | Operations | Ongoing or recurring work that sustains an organization's functions. It may include repeated projects, programs and routines. |
 | Workstream | A grouping of related work by subject or outcome. |
 | Sprint | A time-boxed iteration of work, not a synonym for workstream. |

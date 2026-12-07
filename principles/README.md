@@ -28,3 +28,7 @@ The foundational propositions of KWT. They describe useful defaults for organizi
 13. Local optimization does not equal systemic optimization. An improvement that does not relieve the limiting constraint, directly or indirectly, does not increase system throughput. Evaluate other benefits such as quality, cost and risk separately. See [Constraint-focused improvement](../methods/constraint-focused-improvement.md).
 14. Make all four categories of work visible and allocate capacity deliberately. Protect ongoing operations, respond proportionately to unexpected demands, invest in internal improvements and account for external commitments. See [Four categories of work](../frameworks/four-categories-of-work.md).
 15. Establish necessity before optimization. Do not improve a part, process or requirement before establishing whether it should exist. Question requirements and eliminate unnecessary elements before simplifying, accelerating or automating what remains. See [Necessity-first improvement](../methods/necessity-first-improvement.md).
+
+## Delivery tradeoffs
+
+16. Scope, budget and timeline are interdependent. A material change to one should prompt a reassessment of the others. Tradeoffs should be explicit, authorized and evaluated against the intended outcome. Do not silently compromise acceptance criteria. See [Triple constraint](../frameworks/triple-constraint.md).
