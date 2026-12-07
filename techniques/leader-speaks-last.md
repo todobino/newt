@@ -2,12 +2,12 @@
 
 **Protect independent judgment from the influence of authority.**
 
-When gathering perspectives on a decision, the most senior participant or designated decision-maker should ordinarily withhold their preferred answer until others have expressed their own views. Where status differences are substantial, inviting contributions in ascending order of seniority can further reduce premature alignment.
+When gathering perspectives on a decision, the most senior participant or designated decision-maker should ordinarily withhold their preferred answer until others have expressed their own views. The recommended default for decision discussions is ascending order of seniority: invite the most junior participant first, then progressively more senior participants, with the leader speaking last. This is a preference, not a mandatory rule; adapt it when expertise, accessibility, urgency or unclear reporting relationships make another order more useful.
 
 ## Application
 
 1. State the decision question, context and constraints without announcing a preferred outcome.
-2. Invite each relevant participant to offer their independent assessment. Consider asking for written input first on sensitive or complex decisions.
+2. Invite each relevant participant to offer their independent assessment, ordinarily in ascending order of seniority. Consider asking for written input first on sensitive or complex decisions.
 3. Listen and ask neutral clarifying questions. Avoid signaling approval or disapproval prematurely.
 4. Express the leader's judgment after the input round and weigh the evidence before deciding or handing the decision back to its authorized owner.
 
