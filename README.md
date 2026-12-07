@@ -38,6 +38,7 @@ KWT is not a claim to have invented project management. It synthesizes establish
 10. Scope, time and cost are interdependent. Make delivery tradeoffs explicit and preserve the intended outcome.
 11. Seek independent judgment before decisions, establish accountable decision authority and commit to coordinated execution. Preserve dissent for learning and escalate material new evidence or risks.
 12. Match the rigor of decision-making to consequences and reversibility. Favor rapid, bounded experiments over unnecessary deliberation.
+13. Establish shared priorities before execution so workers can make aligned decisions independently. Evaluate priority quality, decision quality and outcome quality separately.
 
 ## Related work
 
