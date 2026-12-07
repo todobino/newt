@@ -7,3 +7,4 @@ A method is a repeatable approach to accomplishing a class of work. KWT does not
 
 - [Constraint-focused improvement](constraint-focused-improvement.md): apply the Theory of Constraints and Five Focusing Steps to improve system-level performance.
 - [Necessity-first improvement](necessity-first-improvement.md): question requirements, eliminate unnecessary elements, simplify, accelerate and automate in sequence.
+- [Consultative decision-making](consultative-decision-making.md): gather independent stakeholder input, decide with clear authority and coordinate execution.
