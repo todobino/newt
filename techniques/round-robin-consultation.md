@@ -7,7 +7,7 @@ A round-robin, also called a structured go-around, is a meeting facilitation tec
 ## Application
 
 1. Identify the decision, participants and question. Explain whether the meeting is consultative or has collective decision authority.
-2. Invite each participant to contribute facts, a recommendation, reasoning or concerns. Allow a pass or a written contribution where appropriate. Set a proportionate time limit.
+2. Invite each participant to contribute facts, a recommendation, reasoning or concerns. Allow a pass or a written contribution where appropriate. Set a proportionate time limit. For decision discussions with differing seniority, prefer ascending order of seniority and invite the leader last.
 3. Ask participants to listen without unnecessary interruption. Capture material points and reserve further discussion for the end of the round.
 4. Clarify disagreements and unresolved risks. Invite omitted perspectives, including affected stakeholders who could not attend.
 5. Hand the decision to the authorized decision-maker or applicable collective process. Pair with [leader speaks last](leader-speaks-last.md) when authority may bias responses.
