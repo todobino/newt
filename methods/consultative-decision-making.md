@@ -6,8 +6,8 @@ Consultative decision-making is a repeatable approach for decisions that benefit
 
 ## Application
 
-1. Frame the decision: state the question, desired outcome, constraints, who decides and when a decision is needed.
-2. Gather independent input from relevant participants. Ask for facts, recommendations, reasoning, risks and concerns. Use a [round-robin consultation](../techniques/round-robin-consultation.md) where useful.
+1. Frame the decision: state the question, desired outcome, constraints, who decides and when a decision is needed. Assess [decision reversibility](../frameworks/decision-reversibility.md) to determine how much deliberation and consultation are warranted.
+2. Gather independent input from relevant participants. Ask for facts, recommendations, reasoning, risks and concerns. Use a [round-robin consultation](../techniques/round-robin-consultation.md) where useful, preferably in ascending order of seniority when hierarchy is relevant.
 3. Clarify and challenge assumptions. Encourage candid, respectful disagreement and distinguish evidence from preferences. The decision-maker should ordinarily [speak last](../techniques/leader-speaks-last.md) when expressing their own preferred direction.
 4. Decide promptly when sufficient information is available. Explain the chosen direction, material tradeoffs and reasons. If the information is insufficient or required authority is absent, identify the missing input, owner and decision deadline or escalate.
 5. Record the decision, accountable owner, next actions, significant dissent and any review conditions. Apply [disagree and commit](../principles/disagree-and-commit.md) so the team supports execution rather than continually reopening the same debate.
@@ -19,7 +19,7 @@ All relevant participants should have an opportunity to contribute, regardless o
 
 ## When to use it
 
-Use this method when information is distributed across a team, coordination matters and decision ownership is clear. For routine reversible decisions, individual judgment or asynchronous consultation may be more efficient. For consequential or irreversible decisions, allow proportionate analysis, specialist review and required approval. Where authority has been delegated, let the delegated owner decide; where collective approval is mandated, follow that process. Consultation should be genuine, not a ritual used to justify a predetermined conclusion.
+Use this method when information is distributed across a team, coordination matters and decision ownership is clear. For routine reversible decisions, individual judgment or asynchronous consultation may be more efficient. Match the process to the [one-way or two-way door](../frameworks/decision-reversibility.md) distinction rather than requiring a full consultation for every decision. For consequential or irreversible decisions, allow proportionate analysis, specialist review and required approval. Where authority has been delegated, let the delegated owner decide; where collective approval is mandated, follow that process. Consultation should be genuine, not a ritual used to justify a predetermined conclusion.
 
 ## Intellectual origins
 
