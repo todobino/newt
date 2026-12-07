@@ -32,3 +32,8 @@ The foundational propositions of KWT. They describe useful defaults for organizi
 ## Delivery tradeoffs
 
 16. Scope, time and cost are interdependent. A material change to one should prompt a reassessment of the others. Tradeoffs should be explicit, authorized and evaluated against the intended outcome. Do not silently compromise acceptance criteria. See [Triple constraint](../frameworks/triple-constraint.md).
+
+## Decision-making and team cohesion
+
+17. Seek candid, independent input before deciding. Consultation informs the accountable decision-maker without requiring consensus. See [Consultative decision-making](../methods/consultative-decision-making.md).
+18. [Disagree and commit](disagree-and-commit.md). Preserve intellectual independence while supporting the legitimate decision and coordinated execution. Reopen decisions when material new evidence, risk or governance concerns warrant it.
