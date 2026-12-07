@@ -37,3 +37,4 @@ The foundational propositions of KWT. They describe useful defaults for organizi
 
 17. Seek candid, independent input before deciding. Consultation informs the accountable decision-maker without requiring consensus. See [Consultative decision-making](../methods/consultative-decision-making.md).
 18. [Disagree and commit](disagree-and-commit.md). Preserve intellectual independence while supporting the legitimate decision and coordinated execution. Reopen decisions when material new evidence, risk or governance concerns warrant it.
+19. Match the rigor of decision-making to the consequences and difficulty of reversing the decision. Prefer rapid, delegated decisions where exposure is bounded and reversal is practical; apply greater care where commitments are lasting or risks are substantial. See [Decision reversibility](../frameworks/decision-reversibility.md).
