@@ -2,7 +2,7 @@
 
 **Purpose to practice.**
 
-An evolving framework of concepts, principles, methods and practices for understanding, organizing and accomplishing work.
+An evolving framework of concepts, principles, frameworks, methods, techniques and practices for understanding, organizing and accomplishing work.
 
 By Brian Kimble.
 
@@ -18,6 +18,7 @@ KWT is not a claim to have invented project management. It synthesizes establish
 | [Principles](principles/README.md) | Foundational propositions |
 | [Frameworks](frameworks/README.md) | Structures for organizing work |
 | [Methods](methods/README.md) | Approaches to managing and delivering work |
+| [Techniques](techniques/README.md) | Situational tactics for addressing specific work problems |
 | [Practices](practices/README.md) | Concrete behaviors and checks |
 | [Essays](essays/README.md) | Explorations and evolving theory |
 | [Templates](templates/README.md) | Reusable planning and review artifacts |
@@ -40,6 +41,6 @@ KWT is not a claim to have invented project management. It synthesizes establish
 
 [CORA](https://github.com/todobino/cora), Conventions for Organizing and Running Agents, applies compatible principles to agentic systems. KWT is broader and does not require AI or any particular software.
 
-This is a living body of work. Proposed methods and essays are exploratory rather than universally binding. Contributions and critique are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
+This is a living body of work. Proposed methods, techniques and essays are exploratory rather than universally binding. Contributions and critique are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Licensed under [CC BY 4.0](LICENSE).
