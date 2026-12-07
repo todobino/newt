@@ -6,12 +6,12 @@ Consultative decision-making is a repeatable approach for decisions that benefit
 
 ## Application
 
-1. Frame the decision: state the question, desired outcome, constraints, who decides and when a decision is needed. Assess [decision reversibility](../frameworks/decision-reversibility.md) to determine how much deliberation and consultation are warranted.
+1. Frame the decision: state the question, desired outcome, constraints, who decides and when a decision is needed. Identify applicable priorities or establish them through [priority-aligned decision-making](priority-aligned-decision-making.md). Assess [decision reversibility](../frameworks/decision-reversibility.md) to determine how much deliberation and consultation are warranted.
 2. Gather independent input from relevant participants. Ask for facts, recommendations, reasoning, risks and concerns. Use a [round-robin consultation](../techniques/round-robin-consultation.md) where useful, preferably in ascending order of seniority when hierarchy is relevant.
 3. Clarify and challenge assumptions. Encourage candid, respectful disagreement and distinguish evidence from preferences. The decision-maker should ordinarily [speak last](../techniques/leader-speaks-last.md) when expressing their own preferred direction.
-4. Decide promptly when sufficient information is available. Explain the chosen direction, material tradeoffs and reasons. If the information is insufficient or required authority is absent, identify the missing input, owner and decision deadline or escalate.
+4. Decide promptly when sufficient information is available. Explain the chosen direction, material tradeoffs, applicable priorities and reasons. If the information is insufficient or required authority is absent, identify the missing input, owner and decision deadline or escalate.
 5. Record the decision, accountable owner, next actions, significant dissent and any review conditions. Apply [disagree and commit](../principles/disagree-and-commit.md) so the team supports execution rather than continually reopening the same debate.
-6. Review outcomes against the intended result. Learn from dissent and evidence; correct course if material assumptions change.
+6. Review outcomes against the intended result and assess the decision against the priorities and information available when it was made. Learn from dissent and evidence; correct course if material assumptions change.
 
 ## Decision rights
 
