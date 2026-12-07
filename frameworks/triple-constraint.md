@@ -59,7 +59,7 @@ The team should assess the effort, dependencies and value of the additions. Poss
 
 1. Establish the intended outcome, acceptance criteria and scope boundaries.
 2. Estimate time, cost and resource requirements from the actual work and its dependencies.
-3. Agree which attributes are fixed, preferred or flexible and identify the decision authority.
+3. Agree which attributes are fixed, preferred or flexible and identify the decision authority. Establish which flexible attributes take priority when tradeoffs arise; see [Priority-aligned decision-making](../methods/priority-aligned-decision-making.md).
 4. When a change arises, assess alternatives and their effects on all three attributes, quality, risk and expected value.
 5. Obtain authorization for material changes, update the baseline and communicate consequences to affected owners.
 
