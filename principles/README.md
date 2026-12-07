@@ -31,4 +31,4 @@ The foundational propositions of KWT. They describe useful defaults for organizi
 
 ## Delivery tradeoffs
 
-16. Scope, budget and timeline are interdependent. A material change to one should prompt a reassessment of the others. Tradeoffs should be explicit, authorized and evaluated against the intended outcome. Do not silently compromise acceptance criteria. See [Triple constraint](../frameworks/triple-constraint.md).
+16. Scope, time and cost are interdependent. A material change to one should prompt a reassessment of the others. Tradeoffs should be explicit, authorized and evaluated against the intended outcome. Do not silently compromise acceptance criteria. See [Triple constraint](../frameworks/triple-constraint.md).
