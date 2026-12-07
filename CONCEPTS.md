@@ -56,8 +56,11 @@ KWT uses a common vocabulary to distinguish purpose, organization, work planning
 | Throughput | The rate at which a defined work system delivers completed, accepted units of output. The unit and system boundary must be specified. |
 | Local optimization | An improvement to the performance of a component or stage considered independently of the whole system. |
 | Systemic optimization | An improvement to the performance of the defined system against its objective, established through evidence at the system level. |
+| Requirement | A condition that an outcome, system or implementation must satisfy, with an identifiable rationale and accountable authority. Distinguish required outcomes from proposed means. |
+| Cycle time | Elapsed time between defined start and finish points for a unit of work or process cycle. Specify the boundary and distinguish it from the rate of accepted output. |
+| Automation | Delegation of execution to a machine or software system under defined conditions and controls. |
 
-The four work categories describe demand on a particular domain's capacity, not additional layers in the work hierarchy. See [Four categories of work](frameworks/four-categories-of-work.md) and [Constraint-focused improvement](methods/constraint-focused-improvement.md).
+The four work categories describe demand on a particular domain's capacity, not additional layers in the work hierarchy. See [Four categories of work](frameworks/four-categories-of-work.md), [Constraint-focused improvement](methods/constraint-focused-improvement.md) and [Necessity-first improvement](methods/necessity-first-improvement.md).
 
 ## Execution and records
 

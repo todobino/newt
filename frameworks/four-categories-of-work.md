@@ -52,7 +52,7 @@ The team may need to perform all four types during the same day or week. The obj
 
 No category has an absolute priority merely because of its name. Urgent safety or service obligations may override scheduled work, while internal projects can reduce future operational demand. The domain lead remains accountable for decisions within delegated authority.
 
-See [Constraint-focused improvement](../methods/constraint-focused-improvement.md) for deciding where improvement effort is most likely to affect the wider system.
+See [Constraint-focused improvement](../methods/constraint-focused-improvement.md) for deciding where improvement effort is most likely to affect the wider system and [Necessity-first improvement](../methods/necessity-first-improvement.md) for deciding what work should be removed before improving or automating the remainder.
 
 ## Intellectual origins
 

@@ -57,6 +57,10 @@ flowchart TD
 
 See [Four categories of work](../frameworks/four-categories-of-work.md) and [Goal-oriented management](../frameworks/goal-oriented-management.md).
 
+## Complementary method
+
+The Theory of Constraints helps determine where improvement effort should be directed. [Necessity-first improvement](necessity-first-improvement.md) helps determine whether the targeted requirement, part or process should exist and how to improve what remains. A constraint may be eliminated through an authorized change to an unnecessary requirement or process rather than expanded. Reassess system throughput after any material change; do not assume a faster local cycle improves the entire system.
+
 ## Intellectual origins
 
 - Eliyahu M. Goldratt and Jeff Cox, *The Goal* (1984), introduces the Theory of Constraints through manufacturing operations.
