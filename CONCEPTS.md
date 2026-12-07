@@ -10,7 +10,7 @@ KWT uses a common vocabulary to distinguish purpose, organization, work planning
 | Vision | The desired future state that progress on the mission would help realize. |
 | Initiative | A strategic direction or significant coordinated effort that advances the vision. |
 | Goal | A desired outcome with observable completion criteria. Goals may occur at any organizational level. |
-| Priority | The relative importance assigned to an outcome or work item when allocating attention and resources. |
+| Priority | The relative importance assigned to an outcome, work item or decision criterion when allocating attention and resources or resolving tradeoffs. |
 
 ## Organizational structure
 
@@ -20,6 +20,8 @@ KWT uses a common vocabulary to distinguish purpose, organization, work planning
 | Domain Lead | The person or delegated agent accountable for coordinating the domain's work within its authority. |
 | Stakeholder | A person or organization affected by or able to influence an outcome. |
 | Domain expert | Someone with relevant specialized knowledge; subject matter expertise informs decisions without automatically granting decision authority. |
+| Decision | An authorized choice among alternatives, establishing a direction, commitment or basis for subsequent action. |
+| Governing priority | An explicitly established preference that guides tradeoffs across a defined scope and period, subject to binding constraints and decision authority. See [Priority-aligned decision-making](methods/priority-aligned-decision-making.md). |
 | Governance | The allocation of decision authority, accountability and binding constraints. |
 | Charter | A foundational description of purpose, mandate, authority and boundaries. |
 | Policy | An adaptable governing rule that operates within the charter. |
