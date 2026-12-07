@@ -6,7 +6,7 @@ Predictive planning is useful where dependencies, constraints and acceptance req
 
 ## Method
 
-1. Define the goal and its Definition of Done. Identify scope, timeline and resource limits.
+1. Define the goal and its Definition of Done. Identify scope, budget and timeline, including which constraints are fixed or flexible. See [Triple constraint](../frameworks/triple-constraint.md).
 2. Map major dependencies, constraints, milestones and decision gates. Identify which sequencing is necessary rather than merely convenient.
 3. Organize work into outcome-based workstreams. Assign clear owners and identify cross-workstream dependencies.
 4. Distinguish stable work from uncertain work. Plan stable dependencies in more detail; use short iterations or experiments for uncertain work.
