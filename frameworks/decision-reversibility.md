@@ -38,4 +38,4 @@ Speed does not supersede governance, safety, legal obligations or delegated auth
 
 ## Intellectual origins
 
-Jeff Bezos described Type 1 and Type 2 decisions in Amazon's 2015 shareholder letter (published in 2016) and expanded the approach in the [2016 shareholder letter](https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders), under High-Velocity Decision Making. See also the [2015 letter text](https://strategymemos.com/memos/amazon-2015-letter/). KWT adopts the distinction and extends it into an explicit assessment of practical reversibility, consequences and the cost of delay.
+Jeff Bezos described Type 1 and Type 2 decisions in Amazon's 2015 shareholder letter (published in 2016) and expanded the approach in the [2016 shareholder letter](https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders), under High-Velocity Decision Making. See also the [2015 letter text](https://strategymemos.com/memos/amazon-2015-letter/). NEWT adopts the distinction and extends it into an explicit assessment of practical reversibility, consequences and the cost of delay.
