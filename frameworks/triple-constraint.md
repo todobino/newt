@@ -2,7 +2,7 @@
 
 **Scope, time and cost are interdependent.**
 
-The triple constraint (also called the project management triangle or iron triangle) is an established project management model. KWT uses it as a decision framework for making delivery tradeoffs explicit, not as a mathematical law.
+The triple constraint (also called the project management triangle or iron triangle) is an established project management model. NEWT uses it as a decision framework for making delivery tradeoffs explicit, not as a mathematical law.
 
 ## Three attributes
 
@@ -12,7 +12,7 @@ The triple constraint (also called the project management triangle or iron trian
 | Time | How much time is required or available, and when must the work be completed? |
 | Cost | How much money is required or expected to deliver the work? |
 
-KWT uses the traditional terms scope, time and cost. A budget is an authorized financial allocation or spending limit; it constrains cost but does not equal actual or forecast cost. A timeline or schedule expresses the planned dates, milestones and sequencing through which the time constraint is managed. Record nonfinancial resource limits separately when material.
+NEWT uses the traditional terms scope, time and cost. A budget is an authorized financial allocation or spending limit; it constrains cost but does not equal actual or forecast cost. A timeline or schedule expresses the planned dates, milestones and sequencing through which the time constraint is managed. Record nonfinancial resource limits separately when material.
 
 ```mermaid
 flowchart TD
@@ -65,7 +65,7 @@ The team should assess the effort, dependencies and value of the additions. Poss
 
 Apply this proportionately to tasks as well as projects. A small task may only require an agreed output, time limit and effort allowance; a major project may require formal baselines and change control.
 
-## Relationship to other KWT concepts
+## Relationship to other NEWT concepts
 
 - [Goal-oriented management](goal-oriented-management.md) establishes why the undertaking exists and what constitutes success. Staying within the triple constraint does not by itself prove that the outcome creates value.
 - [Constraint-focused improvement](../methods/constraint-focused-improvement.md) identifies what currently limits system performance. The Theory of Constraints is distinct from the triple constraint: one concerns limiting factors in a system, the other concerns interdependent project delivery parameters.
@@ -74,4 +74,4 @@ Apply this proportionately to tasks as well as projects. A small task may only r
 
 ## Intellectual origins
 
-The triple constraint is a widely established project management concept rather than an original KWT theory. See the Project Management Institute's [Manager's challenges: managing constraints](https://www.pmi.org/learning/library/managing-challenges-triple-constraints-6884) and [Scope: mastering the fuzzy constraint](https://www.pmi.org/learning/library/scope-mastering-fuzzy-constraint-6358) for descriptions of the traditional model. The KWT terminology, decision guidance and integration above are an original synthesis of that established concept.
+The triple constraint is a widely established project management concept rather than an original NEWT theory. See the Project Management Institute's [Manager's challenges: managing constraints](https://www.pmi.org/learning/library/managing-challenges-triple-constraints-6884) and [Scope: mastering the fuzzy constraint](https://www.pmi.org/learning/library/scope-mastering-fuzzy-constraint-6358) for descriptions of the traditional model. The NEWT terminology, decision guidance and integration above are an original synthesis of that established concept.
