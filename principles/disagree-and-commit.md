@@ -19,4 +19,4 @@ Commitment is not an obligation to ignore new evidence, conceal defects, violate
 
 ## Intellectual origins
 
-Amazon formalizes this principle as [Have Backbone; Disagree and Commit](https://www.aboutamazon.com/about-us/leadership-principles). Jeff Bezos explains its reciprocal application and relationship to decision speed in his [2016 shareholder letter](https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders). KWT adopts the underlying principle and connects it to [consultative decision-making](../methods/consultative-decision-making.md).
+Amazon formalizes this principle as [Have Backbone; Disagree and Commit](https://www.aboutamazon.com/about-us/leadership-principles). Jeff Bezos explains its reciprocal application and relationship to decision speed in his [2016 shareholder letter](https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders). NEWT adopts the underlying principle and connects it to [consultative decision-making](../methods/consultative-decision-making.md).
