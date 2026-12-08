@@ -26,4 +26,4 @@ Do not use it to indefinitely defer critical incidents, safety obligations or th
 
 ## Intellectual origins
 
-ENOF and its name were taught to Brian Kimble by his godfather during his work teaching software team management. This description is KWT's synthesis of Brian's recollection, rather than a transcription of the original teaching materials. Full source attribution can be added when available.
+ENOF and its name were taught to Brian Kimble by his godfather during his work teaching software team management. This description is NEWT's synthesis of Brian's recollection, rather than a transcription of the original teaching materials. Full source attribution can be added when available.
