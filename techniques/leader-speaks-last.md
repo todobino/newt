@@ -21,4 +21,4 @@ Use it when independent information and candid disagreement matter, especially w
 
 ## Intellectual origins
 
-Jeff Bezos explicitly described this practice in his December 2023 [interview with Lex Fridman](https://lexfridman.com/jeff-bezos-transcript), including the rationale for hearing junior participants first. KWT uses it as a technique within [consultative decision-making](../methods/consultative-decision-making.md).
+Jeff Bezos explicitly described this practice in his December 2023 [interview with Lex Fridman](https://lexfridman.com/jeff-bezos-transcript), including the rationale for hearing junior participants first. NEWT uses it as a technique within [consultative decision-making](../methods/consultative-decision-making.md).
