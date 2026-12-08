@@ -1,6 +1,6 @@
 # Hybrid delivery
 
-A proposed KWT method for combining predictive (sometimes called waterfall) planning with adaptive (often called agile) delivery. It synthesizes familiar practices rather than proposing that either tradition be universally superior.
+A proposed NEWT method for combining predictive (sometimes called waterfall) planning with adaptive (often called agile) delivery. It synthesizes familiar practices rather than proposing that either tradition be universally superior.
 
 Predictive planning is useful where dependencies, constraints and acceptance requirements are relatively stable. Adaptive planning is useful where discovery, user feedback or changing conditions affect the next decision. A single project may contain both.
 

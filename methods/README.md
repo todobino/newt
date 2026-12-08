@@ -1,6 +1,6 @@
 # Methods
 
-A method is a repeatable approach to accomplishing a class of work. KWT does not require one universal delivery methodology. A method provides a repeatable approach to a class of work; a [technique](../techniques/README.md) is a narrower tactic selected for a particular situation.
+A method is a repeatable approach to accomplishing a class of work. NEWT does not require one universal delivery methodology. A method provides a repeatable approach to a class of work; a [technique](../techniques/README.md) is a narrower tactic selected for a particular situation.
 
 - [Hybrid delivery](hybrid-delivery.md): combine predictive dependency planning with adaptive iterations.
 - [Outcome-first delegation](outcome-first-delegation.md): turn an intended result into accountable work without overprescribing execution.

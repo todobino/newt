@@ -1,6 +1,6 @@
 # Concepts and terminology
 
-KWT uses a common vocabulary to distinguish purpose, organization, work planning, execution and acceptance. These are working definitions, not claims that every discipline uses the terms identically.
+NEWT uses a common vocabulary to distinguish purpose, organization, work planning, execution and acceptance. These are working definitions, not claims that every discipline uses the terms identically.
 
 ## Strategic direction
 

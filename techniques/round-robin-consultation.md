@@ -22,4 +22,4 @@ Useful for small stakeholder meetings, cross-functional decisions and discussion
 
 ## Intellectual origins
 
-The structured go-around is an established facilitation technique; see [Lucid Meetings' glossary](https://www.lucidmeetings.com/glossary/g) and Sam Kaner et al., *Facilitator's Guide to Participatory Decision-Making* (2nd ed., 2007). This application is KWT's synthesis within [consultative decision-making](../methods/consultative-decision-making.md).
+The structured go-around is an established facilitation technique; see [Lucid Meetings' glossary](https://www.lucidmeetings.com/glossary/g) and Sam Kaner et al., *Facilitator's Guide to Participatory Decision-Making* (2nd ed., 2007). This application is NEWT's synthesis within [consultative decision-making](../methods/consultative-decision-making.md).

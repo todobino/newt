@@ -1,4 +1,4 @@
-# Kimble Work Theory (KWT)
+# NEWT: Naturally Evolving Work Theory
 
 **Purpose to practice.**
 
@@ -6,9 +6,11 @@ An evolving framework of concepts, principles, frameworks, methods, techniques a
 
 By Brian Kimble.
 
-KWT connects the purpose of an organization to the work people and systems actually perform. It separates desired outcomes from plans, plans from execution and execution from verified results. It is intended for human teams, agent-assisted work and combinations of the two.
+Formerly Kimble Work Theory (KWT).
 
-KWT is not a claim to have invented project management. It synthesizes established practices and explores how they can fit together, including strategic planning, project and program management, predictive and adaptive delivery, goal-oriented management and the emerging role of agents.
+NEWT connects the purpose of an organization to the work people and systems actually perform. It separates desired outcomes from plans, plans from execution and execution from verified results. It is intended for human teams, agent-assisted work and combinations of the two.
+
+NEWT is not a claim to have invented project management. It synthesizes established practices and explores how they can fit together, including strategic planning, project and program management, predictive and adaptive delivery, goal-oriented management and the emerging role of agents.
 
 ## Start here
 
@@ -42,7 +44,7 @@ KWT is not a claim to have invented project management. It synthesizes establish
 
 ## Related work
 
-[CORA](https://github.com/todobino/cora), Conventions for Organizing and Running Agents, applies compatible principles to agentic systems. KWT is broader and does not require AI or any particular software.
+[CORA](https://github.com/todobino/cora), Conventions for Organizing and Running Agents, applies compatible principles to agentic systems. NEWT is broader and does not require AI or any particular software.
 
 This is a living body of work. Proposed methods, techniques and essays are exploratory rather than universally binding. Contributions and critique are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 

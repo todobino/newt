@@ -63,7 +63,7 @@ If next-day delivery unexpectedly fails, review the supplier's reliability, what
 
 If a third option costs $1,200, the speed priority does not authorize exceeding the spending limit. Escalate for approval or choose an acceptable alternative.
 
-## Relationship to other KWT concepts
+## Relationship to other NEWT concepts
 
 - [Goal-oriented management](../frameworks/goal-oriented-management.md) establishes the desired outcome; priorities guide choices in pursuing it.
 - [Triple constraint](../frameworks/triple-constraint.md) identifies common delivery tradeoffs between scope, time and cost.
@@ -73,4 +73,4 @@ If a third option costs $1,200, the speed priority does not authorize exceeding 
 
 ## Intellectual origins
 
-This method is a KWT synthesis of Brian Kimble's observations from consulting, project work and effective teams. It describes a working approach rather than a claim that the underlying ideas are novel or that all effective teams use the same meeting cadence.
+This method is a NEWT synthesis of Brian Kimble's observations from consulting, project work and effective teams. It describes a working approach rather than a claim that the underlying ideas are novel or that all effective teams use the same meeting cadence.
