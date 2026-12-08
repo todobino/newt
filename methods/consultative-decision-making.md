@@ -23,7 +23,7 @@ Use this method when information is distributed across a team, coordination matt
 
 ## Intellectual origins
 
-This is a KWT synthesis, not a claim to have invented the approach. It draws on Victor Vroom and Philip Yetton's *Leadership and Decision-Making* (1973), subsequently extended by Vroom and Arthur Jago in *The New Leadership* (1988). The closest established style is group consultation (CII in the original model). The full model selects the degree of participation according to the situation rather than prescribing group consultation universally.
+This is a NEWT synthesis, not a claim to have invented the approach. It draws on Victor Vroom and Philip Yetton's *Leadership and Decision-Making* (1973), subsequently extended by Vroom and Arthur Jago in *The New Leadership* (1988). The closest established style is group consultation (CII in the original model). The full model selects the degree of participation according to the situation rather than prescribing group consultation universally.
 
 - [APA Dictionary of Psychology: Vroom–Yetton–Jago decision model](https://dictionary.apa.org/vroom-yetton-jago-decision-model)
 - [Middle Tennessee State University: Leading People Within Organizations](https://mtsu.pressbooks.pub/usingteamsfororgdev/chapter/chapter-11-leading-people-within-organizations/)
