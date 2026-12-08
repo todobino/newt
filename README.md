@@ -2,11 +2,11 @@
 
 **Purpose to practice.**
 
-An evolving framework of concepts, principles, frameworks, methods, techniques and practices for understanding, organizing and accomplishing work.
+A living framework of concepts, principles, frameworks, methods, techniques and practices for understanding, organizing and accomplishing work.
 
 By Brian Kimble.
 
-Formerly Kimble Work Theory (KWT).
+Formerly Naturally Evolving Work Theory (NEWT).
 
 NEWT connects the purpose of an organization to the work people and systems actually perform. It separates desired outcomes from plans, plans from execution and execution from verified results. It is intended for human teams, agent-assisted work and combinations of the two.
 
@@ -44,8 +44,8 @@ NEWT is not a claim to have invented project management. It synthesizes establis
 
 ## Related work
 
-[CORA](https://github.com/todobino/cora), Conventions for Organizing and Running Agents, applies compatible principles to agentic systems. NEWT is broader and does not require AI or any particular software.
+[COBRA](https://github.com/todobino/cora), Conventions for Organizing, Building and Running Agents, applies compatible principles to agentic systems. NEWT is broader and does not require AI or any particular software.
 
-This is a living body of work. Proposed methods, techniques and essays are exploratory rather than universally binding. Contributions and critique are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
+NEWT evolves through evidence, practice and reviewed contributions. "Naturally evolving" describes an ongoing process of learning and revision, not novelty for its own sake. This is a living body of work. Proposed methods, techniques and essays are exploratory rather than universally binding. Contributions and critique are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Licensed under [CC BY 4.0](LICENSE).
