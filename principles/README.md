@@ -1,6 +1,6 @@
 # Principles
 
-The foundational propositions of KWT. They describe useful defaults for organizing work rather than universal laws.
+The foundational propositions of NEWT. They describe useful defaults for organizing work rather than universal laws.
 
 ## Purpose and outcomes
 
