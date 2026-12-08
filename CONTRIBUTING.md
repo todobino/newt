@@ -1,4 +1,4 @@
-# Contributing to KWT
+# Contributing to NEWT
 
 Propose a clarification, alternative or example through an issue or pull request. Explain what problem it solves and how it relates to existing concepts and principles.
 
