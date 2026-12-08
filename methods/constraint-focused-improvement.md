@@ -4,7 +4,7 @@
 
 An improvement that does not relieve the limiting constraint is not a throughput improvement for the system as a whole. A faster individual process, a busier worker or a larger queue is not evidence of a better system.
 
-This is KWT's application of the Theory of Constraints (TOC), developed by Eliyahu M. Goldratt. The distinction is applicable to physical operations, knowledge work, software delivery and human or agent-assisted workflows.
+This is NEWT's application of the Theory of Constraints (TOC), developed by Eliyahu M. Goldratt. The distinction is applicable to physical operations, knowledge work, software delivery and human or agent-assisted workflows.
 
 ## Define the system first
 
@@ -31,7 +31,7 @@ An intervention outside the constraint can be worthwhile when it reduces cost, d
 
 ## Five Focusing Steps
 
-Use Goldratt's established sequence, adapted here to KWT's goal-first approach. Establish a measurable system objective before applying it.
+Use Goldratt's established sequence, adapted here to NEWT's goal-first approach. Establish a measurable system objective before applying it.
 
 1. **Identify:** Find the factor currently limiting achievement of the system objective. Examine actual output, queues, demand, dependencies and interruptions rather than relying on perceived busyness.
 2. **Exploit:** Make the best use of the constraint with the resources already available. Remove avoidable interruptions, idle time and unsuitable work.
@@ -67,4 +67,4 @@ The Theory of Constraints helps determine where improvement effort should be dir
 - Gene Kim, Kevin Behr and George Spafford, *The Phoenix Project* (2013), applies related ideas to IT work and delivery.
 - [Goldratt Research Labs: Introduction to Theory of Constraints](https://www.goldrattresearchlabs.com/introduction-to-toc/) describes the established Five Focusing Steps.
 
-The five step names are conventional TOC terminology. The definitions, examples and application guidance above are KWT's synthesis, not quotations or a claim of originating TOC.
+The five step names are conventional TOC terminology. The definitions, examples and application guidance above are NEWT's synthesis, not quotations or a claim of originating TOC.
