@@ -16,7 +16,7 @@ Musk's five steps, as described in his 2021 Everyday Astronaut interview, are:
 4. Accelerate cycle time.
 5. Automate.
 
-The labels above retain the source's terminology. The implementation guidance below is KWT's synthesis.
+The labels above retain the source's terminology. The implementation guidance below is NEWT's synthesis.
 
 ```mermaid
 flowchart TD
@@ -40,7 +40,7 @@ Separate required outcomes from preferred implementations. Challenge unnecessary
 
 Test whether a component, process step, handoff, report, meeting or approval can be removed without compromising the intended outcome or a legitimate obligation. Remove what is demonstrably unnecessary before investing in its improvement.
 
-Prefer reversible experiments where possible, check dependencies and establish restoration criteria. Deliberate experimentation can reveal that an apparently redundant element serves a real purpose. Restoration is a useful learning signal, not a failure. Musk has suggested an approximate ten-percent add-back heuristic; KWT treats this as an encouragement to challenge assumptions, not a deletion target or a safety standard.
+Prefer reversible experiments where possible, check dependencies and establish restoration criteria. Deliberate experimentation can reveal that an apparently redundant element serves a real purpose. Restoration is a useful learning signal, not a failure. Musk has suggested an approximate ten-percent add-back heuristic; NEWT treats this as an encouragement to challenge assumptions, not a deletion target or a safety standard.
 
 ### 3. Simplify or optimize
 
@@ -96,4 +96,4 @@ The best result may be eliminating the report entirely, retaining a shorter manu
 - Elon Musk, [Starbase Tour with Everyday Astronaut, Part 1 (August 2021)](https://www.elonmuskarchive.org/video/starbase-tour-with-everyday-astronaut-part-1-202), interview with Tim Dodd.
 - Walter Isaacson, *Elon Musk* (2023), describes the five-step algorithm and its application at Musk's companies.
 
-The Algorithm and its step labels are attributed to Musk. Necessity-first improvement is KWT's name for this generalized application and its integration with goal-oriented management, constraint-focused improvement and the four categories of work.
+The Algorithm and its step labels are attributed to Musk. Necessity-first improvement is NEWT's name for this generalized application and its integration with goal-oriented management, constraint-focused improvement and the four categories of work.
