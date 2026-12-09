@@ -30,4 +30,4 @@ A task count is a useful measure of plan progress, but not a measure of whether 
 
 A blocked report should identify the cause, evidence, options and specific decisions needed. A completion report should connect the original goal and Definition of Done to the results and acceptance evidence.
 
-For agent-specific implementation of these principles, see [COBRA](https://github.com/todobino/cora).
+For agent-specific implementation of these principles, see [COBRA](https://github.com/todobino/cobra).

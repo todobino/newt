@@ -44,7 +44,7 @@ NEWT is not a claim to have invented project management. It synthesizes establis
 
 ## Related work
 
-[COBRA](https://github.com/todobino/cora), Conventions for Organizing, Building and Running Agents, applies compatible principles to agentic systems. NEWT is broader and does not require AI or any particular software.
+[COBRA](https://github.com/todobino/cobra), Conventions for Organizing, Building and Running Agents, applies compatible principles to agentic systems. NEWT is broader and does not require AI or any particular software.
 
 NEWT evolves through evidence, practice and reviewed contributions. "Naturally evolving" describes an ongoing process of learning and revision, not novelty for its own sake. This is a living body of work. Proposed methods, techniques and essays are exploratory rather than universally binding. Contributions and critique are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
